@@ -15,7 +15,7 @@ offensive tooling at the OS level, or blue-team enterprise products. There is a
 gap in between — the self-hosted web app — and that gap is where a lot of real
 work happens.
 
-Maintained by **[Eldor Nabijonov](https://nel-droid.github.io/Resume/)**.
+Maintained by **[Eldor Nabijonov](https://cipheryx.github.io/Resume/)**.
 Contributions welcome via [pull requests](CONTRIBUTING.md).
 
 ---
@@ -140,7 +140,7 @@ at the next similar app — the same mistakes get made.
   TOTP brute-force (MFA bypass within validity window).
 - [CVE-2026-71206](https://www.cve.org/CVERecord?id=CVE-2026-71206) — Shiori JWT
   payload trusted without DB re-validation ·
-  [full writeup](https://github.com/Nel-droid/writeups/blob/main/advisories/shiori-cve-2026-71206.md).
+  [full writeup](https://github.com/cipheryx/writeups/blob/main/advisories/shiori-cve-2026-71206.md).
 - [CVE-2026-106056](https://www.cve.org/CVERecord?id=CVE-2026-106056) — Rundeck
   OS command injection on Windows nodes via unsanitised job options.
 - [CVE-2026-105834](https://www.cve.org/CVERecord?id=CVE-2026-105834) — Rundeck
