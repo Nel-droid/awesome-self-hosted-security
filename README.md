@@ -145,9 +145,6 @@ at the next similar app — the same mistakes get made.
   OS command injection on Windows nodes via unsanitised job options.
 - [CVE-2026-105834](https://www.cve.org/CVERecord?id=CVE-2026-105834) — Rundeck
   path traversal via `resources.source.N.config.file`.
-- [CVE-2026-72585](https://www.cve.org/CVERecord?id=CVE-2026-72585) — Grafana
-  Editor role deletes protected contact points (incomplete fix for
-  CVE-2026-21724).
 - [CVE-2026-71203](https://www.cve.org/CVERecord?id=CVE-2026-71203) —
   changedetection.io unauthenticated OpenAPI schema disclosure.
 - [CVE-2026-71204](https://www.cve.org/CVERecord?id=CVE-2026-71204) —
